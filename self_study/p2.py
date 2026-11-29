@@ -35,7 +35,7 @@ def sayHello():#function out side the class
     print("this hello")
 
 m1=Movie("Leo", 200, 5)
-m2 = Movie("Jawan", 250, 3)
+m2 =Movie("Jawan", 250, 3)
 
 m1.sayHello() #defining function out side the class
 
