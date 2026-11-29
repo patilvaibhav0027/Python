@@ -1,5 +1,6 @@
 class Movie:
-    theatre = "PVR Pune"
+    #variable accessed by all
+    theatre = "PVR Pune"  
     total_booked = 0
 
     def __init__(self, title, price, seats_left): #constructor
@@ -7,8 +8,6 @@ class Movie:
         self.price=price
         self.seats_left = seats_left
         self.revenue = 0
-
-
 
     def display(self):
         print(f"{self.title} | Rs.{self.price} | {self.seats_left} ")
@@ -54,8 +53,8 @@ m1.price=560
 print(m1.price)
 
 
-# m1.screen = "screen A - 1st floor"
-# print(m1.screen)
+m1.screen = "screen A - 1st floor"
+print(m1.screen)
 
 print(Movie.theatre)
 print(Movie.total_booked)
