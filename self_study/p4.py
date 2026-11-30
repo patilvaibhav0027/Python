@@ -22,9 +22,11 @@ class Account:
         self.__balance = balance
 
 
-a1 = Account(101, 1000)
-a1.deposit(500)
-print(a1.get_balance())
+# a1 = Account(101, 1000)
+# a1.deposit(500)
+# print(a1.get_balance())
 
-a1.withdraw(200)
-print(a1.get_balance())
+# a1.withdraw(200)
+# print(a1.get_balance())
+
+Account(101, 1000)
