@@ -30,3 +30,4 @@ print(p1.price)                              # 1800.0  (access attribute outside
 p2.stock = 8                                 # modify attribute outside
 p2.display()    
 print(Product.store, p1.store)               # ShopEasy ShopEasy
+
